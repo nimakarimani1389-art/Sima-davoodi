@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحه ارتباط با من</title>
+    <!-- اضافه کردن فونت و آیکون‌ها -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(255, 75, 75, 0.1), 0 5px 15px rgba(0, 0, 0, 0.05);
+            width: 100%;
+            max-width: 400px;
+            padding: 35px 25px;
+            text-align: center;
+            border: 2px solid rgba(255, 75, 75, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* المان تزیینی قرمز در بالای کارت */
+        .profile-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #ff4b4b, #ff7676);
+        }
+
+        .avatar-container {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #ff4b4b, #ff7676);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 8px 20px rgba(255, 75, 75, 0.3);
+        }
+
+        .avatar-container i {
+            font-size: 45px;
+            color: #ffffff;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #2d3748;
+            margin-bottom: 8px;
+        }
+
+        p {
+            font-size: 14px;
+            color: #718096;
+            margin-bottom: 30px;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 20px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            background: #fdfdfd;
+            border: 1.5px solid #edf2f7;
+            color: #4a5568;
+        }
+
+        .link-btn .right-side {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .link-btn i {
+            font-size: 20px;
+        }
+
+        .link-btn .arrow {
+            font-size: 14px;
+            opacity: 0.4;
+            transition: transform 0.3s ease;
+        }
+
+        /* استایل‌های اختصاصی برای هاور هر دکمه با تم قرمز */
+        .link-btn:hover {
+            transform: translateY(-3px);
+            border-color: #ff4b4b;
+            background: #fff5f5;
+            color: #ff4b4b;
+            box-shadow: 0 10px 20px rgba(255, 75, 75, 0.1);
+        }
+
+        .link-btn:hover .arrow {
+            opacity: 1;
+            transform: translateX(-5px); /* حرکت فلش به سمت چپ در محیط راست‌چین */
+        }
+
+        /* رنگ آیکون‌ها در حالت عادی */
+        .instagram-icon { color: #e1306c; }
+        .telegram-icon { color: #0088cc; }
+        .whatsapp-icon { color: #25d366; }
+        .phone-icon { color: #ff4b4b; }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <!-- بخش پروفایل -->
+        <div class="avatar-container">
+            <i class="fa-solid fa-user"></i>
+        </div>
+        <h1>نام شما</h1>
+        <p>راه‌های ارتباطی با من</p>
+
+        <!-- بخش دکمه‌ها -->
+        <div class="links-container">
+            
+            <!-- اینستاگرام -->
+            <a href="https://instagram.com/sima.davoodi" target="_blank" class="link-btn">
+                <div class="right-side">
+                    <i class="fa-brands fa-instagram instagram-icon"></i>
+                    <span>اینستاگرام</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow"></i>
+            </a>
+
+            <!-- تلگرام -->
+            <a href="https://t.me/sima_davodi" target="_blank" class="link-btn">
+                <div class="right-side">
+                    <i class="fa-brands fa-telegram telegram-icon"></i>
+                    <span>تلگرام</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow"></i>
+            </a>
+
+            <!-- واتساپ -->
+            <a href="https://wa.me/989122838660" target="_blank" class="link-btn">
+                <div class="right-side">
+                    <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                    <span>واتساپ</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow"></i>
+            </a>
+
+            <!-- شماره تماس -->
+            <a href="tel:+989122838660" class="link-btn">
+                <div class="right-side">
+                    <i class="fa-solid fa-phone phone-icon"></i>
+                    <span>شماره تماس</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow"></i>
+            </a>
+
+        </div>
+    </div>
+
+</body>
+</html>
